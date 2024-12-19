@@ -1,4 +1,4 @@
-# Proyecto ISO2 2024 - Segundo Problema: Testing
+# Proyecto ISO2 2024 - Segundo Problema
 
 ## Descripción
 
