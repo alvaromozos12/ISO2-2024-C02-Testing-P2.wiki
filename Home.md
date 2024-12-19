@@ -8,7 +8,7 @@ Este repositorio contiene el código y las pruebas correspondientes al segundo p
 
 El código fuente y las pruebas del proyecto se encuentran en la siguiente ruta:
 
-[Código y Testing](https://github.com/alvaromozos12/ISO2-2024-C02-Testing-P2/tree/main/segundoProblema/src)
+[Pinche aquí](https://github.com/alvaromozos12/ISO2-2024-C02-Testing-P2/tree/main/segundoProblema/src)
 
 Dentro de esta carpeta, encontrarás:
 
