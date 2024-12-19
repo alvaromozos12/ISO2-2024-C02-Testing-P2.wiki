@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Este repositorio contiene el código y las pruebas correspondientes al segundo problema del proyecto **ISO2 2024**. El proyecto ha sido desarrollado por **Álvaro Mozos** y **Raúl Mata** como parte del curso de **Ingeniería del Software (ISO2)**.
+Este repositorio contiene el código y las pruebas correspondientes al segundo problema del proyecto **ISO2 2024**. El proyecto ha sido desarrollado por **Álvaro Mozos** y **Raúl Mata** como parte del curso de **Ingeniería del Software II (ISO2)**.
 
 El objetivo principal de este proyecto es proporcionar un enfoque robusto para la implementación y pruebas de las funcionalidades requeridas en el segundo problema del curso, utilizando metodologías de pruebas y aseguramiento de calidad.
 
